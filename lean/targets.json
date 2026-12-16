@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-174704-90EA-LeastPrimeNondivisorSavesOnLogSquared",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "b848773ca8a58707969b90be9b1115e02fd1c5a78a3f7838e24619ec9b326d5d",
+      "source": {
+        "revision": "ec935dfdc78a4f3380a8b2be858dfbf159222712",
+        "path": "README.md",
+        "sha256": "5a296489945ead98dd6afdc8a43426cee12d8312e4c9b11a01d9d27553745d63",
+        "authors": [
+          "Paul Erdős",
+          "Carl Pomerance"
+        ],
+        "locator": "Printed page 78, section 3, after equation (10), in the sentence beginning “We could not even prove that”.",
+        "prior_credit": "Paul Erdős published the question and credited Carl Pomerance for their joint investigation of the least prime missing from consecutive products. Thomas F. Bloom’s index states the eventual fixed-saving quantifiers."
+      },
+      "reading": {
+        "en": {
+          "statement": "Do there exist a real $\\varepsilon>0$ and a natural number $N$ such that every natural number $n>N$ satisfies $q(n,\\lfloor\\log n\\rfloor)<(1-\\varepsilon)(\\log n)^2$?",
+          "title": "A fixed saving in the logarithm-squared bound for the least prime missing from a consecutive product",
+          "value": "This formalization makes precise whether prime divisibility of a block of logarithmic length allows a uniform positive saving in the leading constant of the logarithm-squared bound."
+        },
+        "zh": {
+          "statement": "是否存在实数 $\\varepsilon>0$ 和自然数 $N$，使每个自然数 $n>N$ 都满足 $q(n,\\lfloor\\log n\\rfloor)<(1-\\varepsilon)(\\log n)^2$？",
+          "title": "连续整数乘积的最小缺失素数能否节省固定比例的对数平方界",
+          "value": "这一形式化明确了对数长度的连续整数乘积中，最小缺失素数的对数平方上界能否统一节省一个固定的正比例。"
+        }
+      }
+    }
+  }
 }
